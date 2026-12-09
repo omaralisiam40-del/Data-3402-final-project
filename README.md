@@ -90,7 +90,7 @@ Recent activity helped on this test set. Adding the 24-hour count caught three m
 
 ## Files and software
 
-The `figures/` folder holds the two PNGs displayed above. This README summarizes the results. The project’s Jupyter notebook contains the data checks, plots, training code, and evaluation. The input file is `credit_card_fraud_2026.csv`. I used Python in Google Colab with pandas, NumPy, Matplotlib, seaborn, and scikit-learn. I used ChatGPT to help write and explain code and organize this README.
+The `figures/` folder holds the two PNGs displayed above. This README summarizes the results. The project’s Jupyter notebook contains the data checks, plots, training code, and evaluation. The input file is `credit_card_fraud_2026.csv`. I used Python in Google Colab with pandas, NumPy, Matplotlib, seaborn, and scikit-learn. I used ChatGPT to help explain code and organize this README.
 
 ## References
 
