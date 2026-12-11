@@ -58,4 +58,4 @@ Recent activity alone did not improve validation performance on this split. Merc
 2. Open [the project notebook](Final_Project_Credit_Card_Fraud.ipynb) in Google Colab and upload the CSV as `credit_card_fraud_2026.csv` in the working directory. The analysis uses Python, pandas, NumPy, Matplotlib, seaborn and scikit-learn.
 3. Run the notebook from top to bottom. **README figure 1** generates the two training histograms from the CSV. **README figure 2** reads the fraud counts from the calculated validation table and plots them. Both cells save their PNGs in the `figures/` folder used by this README.
 
-I used ChatGPT to help write and explain the code and organize the report. [Scikit-learn documentation](https://scikit-learn.org/stable/)
+I used ChatGPT to help and explain the code and organize the report. [Scikit-learn documentation](https://scikit-learn.org/stable/)
